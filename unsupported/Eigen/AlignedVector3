@@ -41,7 +41,7 @@ class AlignedVector3;
 
 namespace internal {
 template <typename Scalar_>
-struct traits<AlignedVector3<Scalar_> > : traits<Matrix<Scalar_, 3, 1, 0, 4, 1> > {};
+struct traits<AlignedVector3<Scalar_> > : traits<Matrix<Scalar_, 3, 1> > {};
 }  // namespace internal
 
 template <typename Scalar_>
